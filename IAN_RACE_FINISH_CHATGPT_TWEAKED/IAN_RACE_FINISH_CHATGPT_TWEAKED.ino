@@ -23,7 +23,7 @@ const uint8_t sensorPin[NUM_LANES] = {A3, A2, A1, A0};
 
 // Thresholds for detecting when object passes (analog 0..1023).
 // TEMT6000 reading will drop when covered; adjust thresholds per lane after testing.
-int threshold[NUM_LANES] = {500, 500, 500, 500}; // lower = darker; set by calibration - Colin notes: 200's were too low, trying 500.
+int threshold[NUM_LANES] = {100, 100, 100, 100}; // lower = darker; set by calibration - Colin notes: 200's were too high, trying 100.
 
 // Debounce / stable time (ms) after detecting a finish to avoid double triggers
 const unsigned long FINISH_DEBOUNCE_MS = 150;
